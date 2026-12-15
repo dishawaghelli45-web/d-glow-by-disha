@@ -1,0 +1,562 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D GLOW BY DISHA | Beauty Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        WELCOME TO D GLOW BY DISHA | BEAUTY • ELEGANCE • CONFIDENCE
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            D GLOW
+            <span>BY DISHA</span>
+        </div>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        <nav id="navLinks">
+            <a href="#home" onclick="closeMenu()">Home</a>
+            <a href="#about" onclick="closeMenu()">About</a>
+            <a href="#makeup" onclick="closeMenu()">Makeup</a>
+            <a href="#brushes" onclick="closeMenu()">Brushes</a>
+            <a href="#skincare" onclick="closeMenu()">Skincare</a>
+            <a href="#gallery" onclick="closeMenu()">Gallery</a>
+            <a href="#contact" onclick="closeMenu()">Contact</a>
+        </nav>
+
+        <div class="cart">
+            ♡ Cart: <span id="cartCount">0</span>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home"
+        style="background-image: linear-gradient(110deg, #fff4ef, #f2d9d5);">
+
+        <div class="hero-content">
+            <p class="small-heading">BEAUTY • ELEGANCE • CONFIDENCE</p>
+
+            <h1>
+                Your Beauty,
+                <span>Your Glow.</span>
+            </h1>
+
+            <p>
+                Discover beautiful makeup, professional brushes
+                and everyday skincare essentials.
+                Find your favourites at D GLOW BY DISHA.
+            </p>
+
+            <a href="#makeup" class="main-btn">SHOP NOW</a>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section">
+        <div class="section-heading">
+            <p>EXPLORE OUR WORLD</p>
+            <h2>Shop By Category</h2>
+        </div>
+
+        
+<div class="category-grid">
+
+    <a href="#makeup" class="category-card"
+       style="background-image: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=85');">
+        <h3>Makeup Collection</h3>
+    </a>
+
+    <a href="#brushes" class="category-card"
+       style="background-image: url('https://bbabysuleman.com/cdn/shop/files/kabuki_brush.jpg?v=1792150690&width=533');">
+        <h3>Makeup Brushes</h3>
+    </a>
+
+    <a href="#skincare" class="category-card"
+       style="background-image: url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85');">
+        <h3>Skincare Essentials</h3>
+    </a>
+
+</div>
+
+    </section>
+
+    <!-- Makeup -->
+    <section class="section product-section" id="makeup">
+
+        <div class="section-heading">
+            <p>BEAUTY STARTS HERE</p>
+            <h2>Makeup Collection</h2>
+            <span>Explore our makeup favourites.</span>
+        </div>
+
+        <div class="product-grid">
+
+            <!-- Foundation -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Mirr_Rose_Silk_Flawless_Foundation.png?v=1782301784&width=533"
+                    alt="Silk Flawless Foundation">
+                </div>
+
+                <div class="product-info">
+                    <h3>Silk Flawless Foundation</h3>
+                    <p>Natural Radiant Finish</p>
+                    <strong>Rs. 2,499</strong>
+                    <button onclick="addToCart('Silk Flawless Foundation')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Concealer -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Perfect_Cover_24H_Hydrating_Concealer_d1bcf491-71b7-4d02-a9cc-1c959fe44126.png?v=1781175696&width=533"
+                    alt="Perfect Cover Concealer">
+                </div>
+
+                <div class="product-info">
+                    <h3>Perfect Cover Concealer</h3>
+                    <p>Hydrating Liquid Concealer</p>
+                    <strong>Rs. 1,499</strong>
+                    <button onclick="addToCart('Perfect Cover Concealer')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Primer -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Miss_Rose_Com_Pk_-_Photo_Finish_Face_Primer.png?v=1780548928&width=533"
+                    alt="Photo Finish Face Primer">
+                </div>
+
+                <div class="product-info">
+                    <h3>Photo Finish Face Primer</h3>
+                    <p>Smooth Makeup Base</p>
+                    <strong>Rs. 1,850</strong>
+                    <button onclick="addToCart('Photo Finish Face Primer')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Blush -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Miss_Rose_Astronaut_s_Golden_Matte_Blush.png?v=1783681242&width=533"
+                    alt="Golden Matte Blush">
+                </div>
+
+                <div class="product-info">
+                    <h3>Golden Matte Blush</h3>
+                    <p>Beautiful Pink Finish</p>
+                    <strong>Rs. 1,299</strong>
+                    <button onclick="addToCart('Golden Matte Blush')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Compact Powder -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Miss_Rose_Two_Way_Compact_Powder_Buy_Online_Pakistan.png?v=1784716566&width=533"
+                    alt="Two Way Compact Powder">
+                </div>
+
+                <div class="product-info">
+                    <h3>Two-Way Compact Powder</h3>
+                    <p>Smooth Pressed Powder</p>
+                    <strong>Rs. 1,599</strong>
+                    <button onclick="addToCart('Two-Way Compact Powder')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Lipstick -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Miss_Rose_Azure_Sky_Lipstick.png?v=1783680644&width=533"
+                    alt="Azure Sky Lipstick">
+                </div>
+
+                <div class="product-info">
+                    <h3>Azure Sky Lipstick</h3>
+                    <p>Rich Colour Finish</p>
+                    <strong>Rs. 1,299</strong>
+                    <button onclick="addToCart('Azure Sky Lipstick')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mascara -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Miss_Rose_Tiger_Mascara_Buy_Online_Pakistan.png?v=1784712305&width=533"
+                    alt="Cat Eye Waterproof Mascara">
+                </div>
+
+                <div class="product-info">
+                    <h3>Cat Eye Waterproof Mascara</h3>
+                    <p>Eye Makeup Essential</p>
+                    <strong>Rs. 1,399</strong>
+                    <button onclick="addToCart('Cat Eye Waterproof Mascara')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Eyeliner -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Miss_Rose_Liquid_Black_Marker_Eyeliner_Buy_Online_Pakistan.png?v=1785402190&width=533"
+                    alt="Liquid Black Marker Eyeliner">
+                </div>
+
+                <div class="product-info">
+                    <h3>Liquid Black Eyeliner</h3>
+                    <p>Precise Eye Definition</p>
+                    <strong>Rs. 899</strong>
+                    <button onclick="addToCart('Liquid Black Eyeliner')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Brushes -->
+    <section class="section brush-section" id="brushes">
+
+        <div class="section-heading">
+            <p>THE PERFECT BEAUTY TOOLS</p>
+            <h2>Makeup Brushes</h2>
+            <span>Different brush collections for your makeup routine.</span>
+        </div>
+
+        <div class="product-grid">
+
+            <!-- 9 Piece Brush Set -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Miss_Rose_9_Pieces_Marble_Makeup_Brush_Collection_Set_-_Miss_Rose_Com.png?v=1790250028&width=533"
+                    alt="Nine Piece Marble Makeup Brush Set">
+                </div>
+
+                <div class="product-info">
+                    <h3>9-Piece Brush Set</h3>
+                    <p>Professional Brush Collection</p>
+                    <strong>Rs. 3,999</strong>
+                    <button onclick="addToCart('9-Piece Brush Set')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- 7 Piece Brush Set -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/01_7.png?v=1789984675&width=533"
+                    alt="Seven Piece Marble Brush Set">
+                </div>
+
+                <div class="product-info">
+                    <h3>7-Piece Marble Brush Set</h3>
+                    <p>Face and Eye Brushes</p>
+                    <strong>Rs. 3,499</strong>
+                    <button onclick="addToCart('7-Piece Marble Brush Set')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Everyday Brush Set -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Miss_Rose_Everyday_Essentials_Makeup_Brush_Set.png?v=1785916264&width=533"
+                    alt="Everyday Essentials Makeup Brush Set">
+                </div>
+
+                <div class="product-info">
+                    <h3>Everyday Brush Set</h3>
+                    <p>Daily Makeup Tools</p>
+                    <strong>Rs. 1,999</strong>
+                    <button onclick="addToCart('Everyday Brush Set')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- 5 Piece Brush Set -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/5_215bad1e-acee-429e-9736-32793a22218f.png?v=1783680431&width=533"
+                    alt="Five Piece Makeup Brush Set">
+                </div>
+
+                <div class="product-info">
+                    <h3>5-Piece Brush Set</h3>
+                    <p>Soft Face and Eye Brushes</p>
+                    <strong>Rs. 2,499</strong>
+                    <button onclick="addToCart('5-Piece Brush Set')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Skincare -->
+    <section class="section" id="skincare">
+
+        <div class="section-heading">
+            <p>CARE FOR YOURSELF</p>
+            <h2>Skincare & Cleansing</h2>
+            <span>Everyday cleansing and skincare essentials.</span>
+        </div>
+
+        <div class="product-grid">
+
+            <!-- Foaming Cleanser -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Miss_Rose_Skin_Revive_Foaming_Cleanser_-_Miss_Rose_Com_PK.png?v=1783680358&width=533"
+                    alt="Skin Revive Foaming Cleanser">
+                </div>
+
+                <div class="product-info">
+                    <h3>Foaming Cleanser</h3>
+                    <p>Daily Face Cleanser</p>
+                    <strong>Rs. 1,499</strong>
+                    <button onclick="addToCart('Foaming Cleanser')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Facial Cleanser -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/79ycn7kjdz41cj11684225429.jpg?v=1690183236&width=533"
+                    alt="Clear Radiant Facial Cleanser">
+                </div>
+
+                <div class="product-info">
+                    <h3>Facial Cleanser</h3>
+                    <p>Clear Radiant Cleanser</p>
+                    <strong>Rs. 999</strong>
+                    <button onclick="addToCart('Facial Cleanser')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Makeup Remover -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Missrose_Gentle_Makeup_Remover.png?v=1792664239&width=533"
+                    alt="Gentle Makeup Remover">
+                </div>
+
+                <div class="product-info">
+                    <h3>Gentle Makeup Remover</h3>
+                    <p>Gentle Cleansing Formula</p>
+                    <strong>Rs. 1,299</strong>
+                    <button onclick="addToCart('Gentle Makeup Remover')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Facial Wipes -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                    src="https://missrose.com.pk/cdn/shop/files/Miss_Rose_Fruity_Wipes_-_Miss_Rose_Com_Pk.png?v=1783680466&width=533"
+                    alt="Fruity Facial Cleaning Wipes">
+                </div>
+
+                <div class="product-info">
+                    <h3>Fruity Facial Wipes</h3>
+                    <p>Everyday Cleansing Wipes</p>
+                    <strong>Rs. 599</strong>
+                    <button onclick="addToCart('Fruity Facial Wipes')">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about-section" id="about">
+
+        <div class="about-image">
+            <img
+            src="https://missrose.com.pk/cdn/shop/files/Miss_rose_Rosa_Mosqueta_Mornaje.png?v=1783680359&width=533"
+            alt="Elegant beauty product display">
+        </div>
+
+        <div class="about-content">
+            <p class="small-heading">ABOUT OUR BRAND</p>
+
+            <h2>Beauty Is In The Details</h2>
+
+            <p>
+                Welcome to D GLOW BY DISHA, a beauty destination
+                created for makeup and skincare lovers.
+            </p>
+
+            <p>
+                Our collection brings together makeup essentials,
+                beautiful brush sets and everyday cleansing products.
+                We believe beauty is about confidence and personal style.
+            </p>
+
+            <a href="#makeup" class="main-btn">EXPLORE COLLECTION</a>
+        </div>
+
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="gallery">
+
+        <div class="section-heading">
+            <p>A LOOK INTO OUR COLLECTION</p>
+            <h2>Beauty Gallery</h2>
+            <span>Product photography from our beauty world.</span>
+        </div>
+
+        <div class="gallery-grid">
+
+            <img
+            src="https://missrose.com.pk/cdn/shop/files/Best_Two_Way_Compact_Powder_Miss_Rose.jpg?v=1784716613&width=533"
+            alt="Compact powder product display">
+
+            <img
+            src="https://missrose.com.pk/cdn/shop/files/MissRose_Dream_Glide_Lipstick_-_Miss_Rose_Com_Pk_shade_card.png?v=1782803033&width=533"
+            alt="Lipstick shades and product">
+
+            <img
+            src="https://missrose.com.pk/cdn/shop/files/Best_Waterproof_Mascara_For_Long_Lashes.png?v=1784712344&width=533"
+            alt="Mascara product detail">
+
+            <img
+            src="https://missrose.com.pk/cdn/shop/files/Miss_Rose_Photo_Finish_Face_Primer_-_Miss_Rose_Com_Pk_nozel.png?v=1748082151&width=533"
+            alt="Face primer product detail">
+
+            <img
+            src="https://missrose.com.pk/cdn/shop/files/Miss_Rose_9_Pieces_Marble_Makeup_Brush_Collection_Set_-_Miss_Rose_Com_Pk.png?v=1783680506&width=533"
+            alt="Professional makeup brush collection">
+
+            <img
+            src="https://missrose.com.pk/cdn/shop/files/Miss_rose_Rosa_Mosqueta_Mornaje.png?v=1783680359&width=533"
+            alt="Elegant skincare product display">
+
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+
+        <h2>Stay In The Glow</h2>
+
+        <p>
+            Subscribe to receive beauty updates and new collection news.
+        </p>
+
+        <form id="newsletterForm">
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email address"
+                required
+            >
+
+            <button type="submit">SUBSCRIBE</button>
+        </form>
+
+        <p id="message"></p>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+
+        <div class="section-heading">
+            <p>GET IN TOUCH</p>
+            <h2>Contact Us</h2>
+        </div>
+
+        <div class="contact-details">
+
+            <div>
+                <span>✉</span>
+                <h3>Email</h3>
+                <p>hello@dglowbydisha.com</p>
+            </div>
+
+            <div>
+                <span>♡</span>
+                <h3>Our Brand</h3>
+                <p>D GLOW BY DISHA</p>
+            </div>
+
+            <div>
+                <span>◎</span>
+                <h3>Instagram</h3>
+                <p>@dglowbydisha</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>D GLOW <span>BY DISHA</span></h2>
+
+        <p>Beauty • Elegance • Confidence</p>
+
+        <p class="copyright">
+            © 2026 D GLOW BY DISHA. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
